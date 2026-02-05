@@ -1,0 +1,989 @@
+{
+    "schema_version": "1.0.0",
+    "program": {
+        "program_id": "spartan-3-summits-2026",
+        "name": "SPARTAN HARDCORE",
+        "subtitle": "3 Cumbres en 3 Semanas",
+        "description": "Programa de periodización de 3 semanas para ascenso progresivo: Cerro El Pintor (4,180m), Cerro Leonera (4,954m) y Cerro El Plomo (5,424m).",
+        "language": "es-CL",
+        "difficulty": "advanced",
+        "tags": [
+            "mountaineering",
+            "high_altitude",
+            "functional_strength",
+            "myofascial_release",
+            "periodization"
+        ]
+    },
+    "exercise_library": [
+        {
+            "exercise_id": "bici_hiit",
+            "name": "Bicicleta Intervalos HIIT",
+            "category": "conditioning",
+            "description": "Intervalos cortos de máxima potencia en bicicleta estática.",
+            "purpose": "Mejorar potencia anaeróbica, VO2max y tolerancia al lactato.",
+            "equipment": [
+                "bicicleta_estatica"
+            ],
+            "primary_muscles": [
+                "cuadriceps",
+                "gluteos",
+                "isquiotibiales",
+                "gemelos",
+                "core"
+            ],
+            "media": {
+                "thumbnail": "bici_hiit_thumb.webp",
+                "video": "bici_hiit_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "fr_aductores",
+            "name": "Foam Roller Destrucción Aductores",
+            "category": "mobility",
+            "description": "Liberación miofascial profunda e intensa de todo el grupo aductor.",
+            "purpose": "Prevenir calambres en montaña, liberar trigger points.",
+            "equipment": [
+                "foam_roller"
+            ],
+            "primary_muscles": [
+                "aductores"
+            ],
+            "media": {
+                "thumbnail": "fr_aductores_thumb.webp",
+                "video": "fr_aductores_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "fr_cuadriceps",
+            "name": "Foam Roller Cuádriceps Profundo",
+            "category": "mobility",
+            "description": "Liberación miofascial de los 4 cabezas del cuádriceps.",
+            "purpose": "Prevenir rodilla de corredor en descensos.",
+            "equipment": [
+                "foam_roller"
+            ],
+            "primary_muscles": [
+                "cuadriceps"
+            ],
+            "media": {
+                "thumbnail": "fr_cuadriceps_thumb.webp",
+                "video": "fr_cuadriceps_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "fr_itband",
+            "name": "Foam Roller IT Band + TFL",
+            "category": "mobility",
+            "description": "Liberación miofascial de la banda iliotibial y TFL.",
+            "purpose": "Prevenir síndrome de banda iliotibial.",
+            "equipment": [
+                "foam_roller"
+            ],
+            "primary_muscles": [
+                "it_band",
+                "tfl"
+            ],
+            "media": {
+                "thumbnail": "fr_itband_thumb.webp",
+                "video": "fr_itband_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "fr_gluteos",
+            "name": "Foam Roller Glúteos + Piriforme",
+            "category": "mobility",
+            "description": "Liberación profunda de glúteos con foco en piriforme.",
+            "purpose": "Liberar piriforme para prevenir ciática.",
+            "equipment": [
+                "foam_roller"
+            ],
+            "primary_muscles": [
+                "gluteos",
+                "piriforme"
+            ],
+            "media": {
+                "thumbnail": "fr_gluteos_thumb.webp",
+                "video": "fr_gluteos_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "fr_gemelos",
+            "name": "Foam Roller Gemelos + Sóleo",
+            "category": "mobility",
+            "description": "Liberación de gastrocnemio y sóleo.",
+            "purpose": "Liberar sóleo para eficiencia en subidas.",
+            "equipment": [
+                "foam_roller"
+            ],
+            "primary_muscles": [
+                "gemelos",
+                "soleo"
+            ],
+            "media": {
+                "thumbnail": "fr_gemelos_thumb.webp",
+                "video": "fr_gemelos_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "hip_cars",
+            "name": "Hip CARs Controlados",
+            "category": "mobility",
+            "description": "Rotaciones articulares controladas de cadera.",
+            "purpose": "Lubricar cápsula articular de cadera.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "caderas"
+            ],
+            "media": {
+                "thumbnail": "hip_cars_thumb.webp",
+                "video": "hip_cars_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "frog_stretch",
+            "name": "Frog Stretch Progresivo",
+            "category": "mobility",
+            "description": "Estiramiento profundo de aductores.",
+            "purpose": "Elongar aductores para prevenir calambres.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "aductores"
+            ],
+            "media": {
+                "thumbnail": "frog_stretch_thumb.webp",
+                "video": "frog_stretch_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "hip_flexor_stretch",
+            "name": "Hip Flexor Stretch",
+            "category": "mobility",
+            "description": "Estiramiento de psoas e ilíaco.",
+            "purpose": "Contrarrestar acortamiento por sedentarismo.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "psoas",
+                "iliaco"
+            ],
+            "media": {
+                "thumbnail": "hip_flexor_thumb.webp",
+                "video": "hip_flexor_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "cat_cow_478",
+            "name": "Cat-Cow 4-7-8",
+            "category": "mobility",
+            "description": "Movilidad espinal con respiración.",
+            "purpose": "Movilizar columna, reducir cortisol.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "columna"
+            ],
+            "media": {
+                "thumbnail": "cat_cow_thumb.webp",
+                "video": "cat_cow_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "step_ups_weighted",
+            "name": "Step-Ups con Mochila",
+            "category": "strength",
+            "description": "Subida a banco con carga.",
+            "purpose": "Fuerza específica de ascenso.",
+            "equipment": [
+                "banco",
+                "mochila"
+            ],
+            "primary_muscles": [
+                "cuadriceps",
+                "gluteos"
+            ],
+            "media": {
+                "thumbnail": "step_ups_thumb.webp",
+                "video": "step_ups_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "bulgarian_squat",
+            "name": "Sentadilla Búlgara",
+            "category": "strength",
+            "description": "Sentadilla unilateral con pie elevado.",
+            "purpose": "Fuerza unilateral máxima.",
+            "equipment": [
+                "banco"
+            ],
+            "primary_muscles": [
+                "cuadriceps",
+                "gluteos"
+            ],
+            "media": {
+                "thumbnail": "bulgarian_thumb.webp",
+                "video": "bulgarian_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "single_leg_rdl",
+            "name": "Peso Muerto Rumano Unilateral",
+            "category": "strength",
+            "description": "Bisagra de cadera en una pierna.",
+            "purpose": "Fortalecimiento de cadena posterior.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "isquiotibiales",
+                "gluteos"
+            ],
+            "media": {
+                "thumbnail": "single_leg_rdl_thumb.webp",
+                "video": "single_leg_rdl_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "glute_bridge_march",
+            "name": "Glute Bridge con Marcha",
+            "category": "accessory",
+            "description": "Bridge isométrico con marcha.",
+            "purpose": "Activación de glúteos con estabilidad.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "gluteos"
+            ],
+            "media": {
+                "thumbnail": "bridge_march_thumb.webp",
+                "video": "bridge_march_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "plank_reach",
+            "name": "Plancha con Alcance",
+            "category": "accessory",
+            "description": "Plancha con extensión de brazos.",
+            "purpose": "Core anti-rotacional.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "core"
+            ],
+            "media": {
+                "thumbnail": "plank_reach_thumb.webp",
+                "video": "plank_reach_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "dead_bug",
+            "name": "Dead Bug",
+            "category": "accessory",
+            "description": "Control de core profundo.",
+            "purpose": "Core profundo, estabilidad lumbar.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "core"
+            ],
+            "media": {
+                "thumbnail": "dead_bug_thumb.webp",
+                "video": "dead_bug_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "clamshells_band",
+            "name": "Clamshells con Banda",
+            "category": "accessory",
+            "description": "Apertura de rodilla contra resistencia.",
+            "purpose": "Activación de glúteo medio.",
+            "equipment": [
+                "banda"
+            ],
+            "primary_muscles": [
+                "gluteo_medio"
+            ],
+            "media": {
+                "thumbnail": "clamshells_thumb.webp",
+                "video": "clamshells_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "calf_raises",
+            "name": "Elevación de Talones",
+            "category": "accessory",
+            "description": "Calf raises en escalón.",
+            "purpose": "Fuerza de gemelos para pendientes.",
+            "equipment": [
+                "escalon"
+            ],
+            "primary_muscles": [
+                "gemelos"
+            ],
+            "media": {
+                "thumbnail": "calf_raises_thumb.webp",
+                "video": "calf_raises_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "stretch_final",
+            "name": "Estiramiento Final",
+            "category": "mobility",
+            "description": "Secuencia de cierre obligatoria.",
+            "purpose": "Elongación post-entrenamiento.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "primary_muscles": [
+                "cuerpo_completo"
+            ],
+            "media": {
+                "thumbnail": "stretch_final_thumb.webp",
+                "video": "stretch_final_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "incline_walk",
+            "name": "Caminata en Pendiente",
+            "category": "conditioning",
+            "description": "Caminata con inclinación.",
+            "purpose": "Acondicionamiento específico montaña.",
+            "equipment": [
+                "treadmill"
+            ],
+            "primary_muscles": [
+                "piernas",
+                "cardio"
+            ],
+            "media": {
+                "thumbnail": "incline_walk_thumb.webp",
+                "video": "incline_walk_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "yoga_flow_mountain",
+            "name": "Yoga Flow Montañista",
+            "category": "mobility",
+            "description": "Secuencia de yoga para montañistas.",
+            "purpose": "Movilidad integral y balance.",
+            "equipment": [
+                "bodyweight"
+            ],
+            "media": {
+                "thumbnail": "yoga_flow_thumb.webp",
+                "video": "yoga_flow_demo.mp4"
+            }
+        },
+        {
+            "exercise_id": "rest_active",
+            "name": "Descanso Activo",
+            "category": "mobility",
+            "description": "Descanso con actividad mínima.",
+            "purpose": "Recuperación sistemica.",
+            "media": {}
+        },
+        {
+            "exercise_id": "approach_mountain",
+            "name": "Aproximación de Montaña",
+            "category": "conditioning",
+            "description": "Día de caminata hacia campamento base.",
+            "purpose": "Aclimatación gradual.",
+            "media": {}
+        },
+        {
+            "exercise_id": "summit_day",
+            "name": "Día de Cumbre",
+            "category": "conditioning",
+            "description": "Protocolo de día de cumbre.",
+            "purpose": "Alcanzar la cumbre con seguridad.",
+            "media": {}
+        }
+    ],
+    "workouts": [
+        {
+            "week": 1,
+            "day": 1,
+            "title": "Oxidación Intensa + Destrucción Miofascial",
+            "duration_minutes": 75,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Intervalos de Potencia",
+                    "items": [
+                        {
+                            "exercise_id": "bici_hiit",
+                            "prescription": {
+                                "sets": 1,
+                                "duration": "20 min",
+                                "notes": "8x30s sprint / 60s rec"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "cooldown",
+                    "title": "Destrucción Miofascial",
+                    "items": [
+                        {
+                            "exercise_id": "fr_aductores",
+                            "prescription": {
+                                "duration": "8 min per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "fr_cuadriceps",
+                            "prescription": {
+                                "duration": "6 min total"
+                            }
+                        },
+                        {
+                            "exercise_id": "fr_itband",
+                            "prescription": {
+                                "duration": "5 min total"
+                            }
+                        },
+                        {
+                            "exercise_id": "fr_gluteos",
+                            "prescription": {
+                                "duration": "5 min total"
+                            }
+                        },
+                        {
+                            "exercise_id": "fr_gemelos",
+                            "prescription": {
+                                "duration": "4 min total"
+                            }
+                        },
+                        {
+                            "exercise_id": "hip_cars",
+                            "prescription": {
+                                "reps": "5 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "frog_stretch",
+                            "prescription": {
+                                "duration": "5 min"
+                            }
+                        },
+                        {
+                            "exercise_id": "hip_flexor_stretch",
+                            "prescription": {
+                                "duration": "1 min per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "cat_cow_478",
+                            "prescription": {
+                                "reps": 15
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 1,
+            "day": 2,
+            "title": "Fuerza Funcional Montaña",
+            "duration_minutes": 55,
+            "blocks": [
+                {
+                    "type": "warmup",
+                    "title": "Activación",
+                    "items": [
+                        {
+                            "exercise_id": "glute_bridge_march",
+                            "prescription": {
+                                "sets": 2,
+                                "reps": 20
+                            }
+                        },
+                        {
+                            "exercise_id": "dead_bug",
+                            "prescription": {
+                                "sets": 2,
+                                "reps": "8 per side"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "strength",
+                    "title": "Fuerza Unilateral",
+                    "items": [
+                        {
+                            "exercise_id": "step_ups_weighted",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "15 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "bulgarian_squat",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "12 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "single_leg_rdl",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "10 per side"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "accessory",
+                    "title": "Core + Estabilidad",
+                    "items": [
+                        {
+                            "exercise_id": "plank_reach",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "10 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "dead_bug",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "10 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "clamshells_band",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "15 per side"
+                            }
+                        },
+                        {
+                            "exercise_id": "calf_raises",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": 20
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "cooldown",
+                    "title": "Estiramiento",
+                    "items": [
+                        {
+                            "exercise_id": "stretch_final",
+                            "prescription": {
+                                "duration": "5 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 1,
+            "day": 3,
+            "title": "Recuperación Activa",
+            "duration_minutes": 45,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Cardio Específico",
+                    "items": [
+                        {
+                            "exercise_id": "incline_walk",
+                            "prescription": {
+                                "duration": "40 min"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "cooldown",
+                    "title": "Yoga",
+                    "items": [
+                        {
+                            "exercise_id": "yoga_flow_mountain",
+                            "prescription": {
+                                "duration": "15 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 1,
+            "day": 4,
+            "title": "Descanso",
+            "duration_minutes": 30,
+            "blocks": [
+                {
+                    "type": "cooldown",
+                    "title": "Descanso Activo",
+                    "items": [
+                        {
+                            "exercise_id": "rest_active",
+                            "prescription": {
+                                "duration": "30 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 1,
+            "day": 5,
+            "title": "Aproximación Pintor",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Aproximación",
+                    "items": [
+                        {
+                            "exercise_id": "approach_mountain",
+                            "prescription": {
+                                "duration": "4 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 1,
+            "day": 6,
+            "title": "Cumbre El Pintor",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Cumbre",
+                    "items": [
+                        {
+                            "exercise_id": "summit_day",
+                            "prescription": {
+                                "duration": "8 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 1,
+            "title": "Recuperación",
+            "duration_minutes": 30,
+            "blocks": [
+                {
+                    "type": "cooldown",
+                    "title": "Descanso Total",
+                    "items": [
+                        {
+                            "exercise_id": "rest_active",
+                            "prescription": {
+                                "duration": "30 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 2,
+            "title": "Oxidación",
+            "duration_minutes": 65,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Intervalos",
+                    "items": [
+                        {
+                            "exercise_id": "bici_hiit",
+                            "prescription": {
+                                "sets": 1,
+                                "notes": "6x30s sprint"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "cooldown",
+                    "title": "Liberación",
+                    "items": [
+                        {
+                            "exercise_id": "fr_aductores",
+                            "prescription": {
+                                "duration": "8 min"
+                            }
+                        },
+                        {
+                            "exercise_id": "fr_cuadriceps",
+                            "prescription": {
+                                "duration": "6 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 3,
+            "title": "Fuerza Funcional",
+            "duration_minutes": 55,
+            "blocks": [
+                {
+                    "type": "strength",
+                    "title": "Fuerza",
+                    "items": [
+                        {
+                            "exercise_id": "step_ups_weighted",
+                            "prescription": {
+                                "sets": 3,
+                                "reps": "15"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 4,
+            "title": "Recuperación Activa",
+            "duration_minutes": 40,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Cardio",
+                    "items": [
+                        {
+                            "exercise_id": "incline_walk",
+                            "prescription": {
+                                "duration": "30 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 5,
+            "title": "Descanso",
+            "duration_minutes": 30,
+            "blocks": [
+                {
+                    "type": "cooldown",
+                    "title": "Descanso",
+                    "items": [
+                        {
+                            "exercise_id": "rest_active",
+                            "prescription": {
+                                "duration": "30 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 6,
+            "title": "Aproximación Leonera",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Aproximación",
+                    "items": [
+                        {
+                            "exercise_id": "approach_mountain",
+                            "prescription": {
+                                "duration": "5 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 2,
+            "day": 7,
+            "title": "Cumbre Leonera",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Cumbre",
+                    "items": [
+                        {
+                            "exercise_id": "summit_day",
+                            "prescription": {
+                                "duration": "8 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 1,
+            "title": "Recuperación",
+            "duration_minutes": 30,
+            "blocks": [
+                {
+                    "type": "cooldown",
+                    "title": "Descanso Total",
+                    "items": [
+                        {
+                            "exercise_id": "rest_active",
+                            "prescription": {
+                                "duration": "30 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 2,
+            "title": "Oxidación Mod",
+            "duration_minutes": 55,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Intervalos Suaves",
+                    "items": [
+                        {
+                            "exercise_id": "bici_hiit",
+                            "prescription": {
+                                "notes": "5x30s soft"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 3,
+            "title": "Fuerza Ligera",
+            "duration_minutes": 40,
+            "blocks": [
+                {
+                    "type": "strength",
+                    "title": "Fuerza Reducida",
+                    "items": [
+                        {
+                            "exercise_id": "step_ups_weighted",
+                            "prescription": {
+                                "sets": 2,
+                                "reps": "12"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 4,
+            "title": "Movilidad Final",
+            "duration_minutes": 35,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Caminata Suave",
+                    "items": [
+                        {
+                            "exercise_id": "incline_walk",
+                            "prescription": {
+                                "duration": "20 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 5,
+            "title": "Carga Máxima",
+            "duration_minutes": 20,
+            "blocks": [
+                {
+                    "type": "cooldown",
+                    "title": "Descanso Total",
+                    "items": [
+                        {
+                            "exercise_id": "rest_active",
+                            "prescription": {
+                                "duration": "20 min"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 6,
+            "title": "Aproximación Plomo",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Aproximación",
+                    "items": [
+                        {
+                            "exercise_id": "approach_mountain",
+                            "prescription": {
+                                "duration": "6 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "week": 3,
+            "day": 7,
+            "title": "Cumbre El Plomo",
+            "duration_minutes": 240,
+            "blocks": [
+                {
+                    "type": "conditioning",
+                    "title": "Cumbre Final",
+                    "items": [
+                        {
+                            "exercise_id": "summit_day",
+                            "prescription": {
+                                "duration": "10 hours"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
